@@ -1,3 +1,10 @@
+<h1>프로젝트 정보</h1>
+<ul>
+<li><a href="https://github.com/woowa-techcamp-2024/Team3-rdParty/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98">개반 컨벤션</a></li>
+<li><a href="https://github.com/woowa-techcamp-2024/Team3-rdParty/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EC%8A%A4%ED%82%A4%EB%A7%88">데이터 베이스 스키마</a></li>
+<li><a href="https://github.com/woowa-techcamp-2024/Team3-rdParty/wiki/%EC%9D%B8%ED%94%84%EB%9D%BC-%EA%B5%AC%EC%84%B1%EB%8F%84">인프라 구성</a></li>
+</ul>
+
 <h1>스크럼 및 회고</h1>
 <ul>
 <li><a href="https://github.com/woowa-techcamp-2024/Team3-rdParty/wiki/1%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC">1주차 스크럼</a></li>
